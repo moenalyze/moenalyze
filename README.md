@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Khatama Putra! 🐋
+### Laboratory Assistant | Machine Learning Enthusiast | Exploring Data Science & AI | Informatics Student at UPNVY
 
-<!--
-**moenalyze/moenalyze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm passionate about turning data into insights and building intelligent systems. Currently a **Machine Learning Cohort at Asah** and **Laboratory Assistant** at UPNVY.
 
-Here are some ideas to get you started:
+🛠 **Tech Stack:**
+* **Languages:** Python, SQL, C++
+* **Machine Learning:** Scikit-Learn, Pandas, NumPy
+* **Deep Learning:** TensorFlow, Keras, Computer Vision, NLP
+* **Tools:** Git, Google Colab, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📈 **Recent Projects:**
+* 🏦 **Financial Transaction Analysis:** Customer Segmentation & Prediction (96% Acc).
+* 🎵 **Spotify Review Sentiment Analysis using Deep Learning (Bi-LSTM):** End-to-end NLP with Bi-LSTM (99% Acc).
+* 🐾 **Animals-10 Image Classification:** Image recognition using MobileNetV2 (95% Acc).
+
+LinkedIn: www.linkedin.com/in/khatama-putra
